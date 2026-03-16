@@ -2,7 +2,7 @@
 
 A professional-grade Python backtesting framework for crypto trading strategies on **Binance Futures** data, featuring an interactive Plotly Dash dashboard, CSV export, and Telegram alerts.
 
-> ⚠️ **Disclaimer:** For educational and research purposes only. Not financial advice. Crypto trading involves significant risk of capital loss.
+> ⚠️ **Disclaimer:** For educational and research purposes only. Not financial advice. Crypto trading involves significant risk of capital loss loss loss.
 
 ---
 
