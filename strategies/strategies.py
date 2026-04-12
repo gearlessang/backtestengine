@@ -1,7 +1,4 @@
-"""
-Built-in Trading Strategies
-Each strategy is a function with signature:
-    fn(df: pd.DataFrame, i: int) -> dict | None
+
 
 Returns:
     dict with keys: signal ("long"|"short"), stop_loss, take_profit
